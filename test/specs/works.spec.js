@@ -50,7 +50,7 @@ describe('next-proxy-manager', () => {
 
             expect(response.headers.get('x-demo-mw1')).toBe('endpoint');
             expect(response.headers.get('x-demo-mw2')).toBe('OVR:async:418:0002');
-            expect(response.headers.get('x-demo-mw3')).toBe('ok: node');
+            expect(response.headers.get('x-demo-mw3')).toBe('en-US:ok: node');
 
             expect(response.headers.get('set-cookie')).toBe('c-demo-mw1=MW1; Path=/, c-demo-mw2=MW2; Path=/foo');
 
@@ -93,7 +93,7 @@ describe('next-proxy-manager', () => {
 
             expect(response.headers.get('x-demo-mw1')).toBe('article');
             expect(response.headers.get('x-demo-mw2')).toBe('OVR:async:418:0002');
-            expect(response.headers.get('x-demo-mw3')).toBe('ok: node');
+            expect(response.headers.get('x-demo-mw3')).toBe('en-US:ok: node');
 
             expect(response.headers.get('set-cookie')).toBe('c-demo-mw1=MW1; Path=/, c-demo-mw2=MW2; Path=/foo');
 

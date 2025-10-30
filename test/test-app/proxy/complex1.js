@@ -13,6 +13,8 @@ export async function proxy(req) {
         }),
     });
 
+    this.locale = 'en-US';
+
     req.headers.set('x-demo-mw1-req', `async:${fetchResponse.status}`);
 
     const reqHeads = new Headers(req.headers);
