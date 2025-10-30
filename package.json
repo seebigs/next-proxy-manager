@@ -1,0 +1,32 @@
+{
+  "name": "next-proxy-manager",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seebigs/next-proxy-manager.git"
+  },
+  "scripts": {
+    "server": "node ./test/server.js",
+    "test": "npm run lint && jest ./test/specs",
+    "jest": "jest ./test/specs",
+    "lint": "eslint"
+  },
+  "jest": {
+    "globalSetup": "./test/serverSetup.js",
+    "globalTeardown": "./test/serverTeardown.js"
+  },
+  "dependencies": {
+    "next": "^16.0.1",
+    "path-to-regexp": "^8.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.38.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.9.2",
+    "@types/react": "^19.2.2",
+    "eslint": "^9.38.0",
+    "globals": "^16.4.0",
+    "jest": "^30.2.0",
+    "typescript": "^5.9.3"
+  }
+}
